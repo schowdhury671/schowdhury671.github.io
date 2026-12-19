@@ -1,18 +1,18 @@
-/* Updated 12 October 2026. Bibliographic data checked against original papers. */
+/* Updated 18 December 2026. Bibliographic data checked against original papers. */
 window.SC_RESEARCH = {
-  "updated": "2026-10-12",
+  "updated": "2026-12-18",
   "papers": [
     {
       "id": "moe-routing",
       "short": "MoE expert selection",
-      "year": 2026,
-      "venue": "arXiv",
+      "year": 2027,
+      "venue": "ICLR",
       "topic": "agents",
       "image": "images/moe-routing-overview.png",
       "recognition": "",
       "title": "Structuring MoE Expert Selection for Agentic Reinforcement Learning",
       "authors": "Bolian Li, Ting-Yao Hu, Cheng-Yu Hsieh, Sanjoy Chowdhury, Oncel Tuzel, Raviteja Vemulapalli",
-      "summary": "Aligning mixture-of-experts routing with agent operations through hierarchical control during reinforcement-learning post-training.",
+      "summary": "We align a mixture-of-experts model\u2019s routing decisions with the operations an agent performs across turns, such as reading or updating a record.",
       "primary": "https://arxiv.org/abs/2610.07332",
       "links": [
         {
@@ -26,14 +26,14 @@ window.SC_RESEARCH = {
     {
       "id": "rltldr",
       "short": "RLTL;DR",
-      "year": 2026,
-      "venue": "arXiv",
+      "year": 2027,
+      "venue": "ICLR",
       "topic": "agents",
       "image": "images/rltldr-overview.png",
       "recognition": "",
       "title": "RLTL;DR: Self-improvement by Internalizing Self-generated Feedback",
       "authors": "Michael Kirchhof, Eleonora Gualdoni, Andrew Szot, Khashayar Gatmiry, Aryo Lotfi, Abbas Kazerouni, Omar Attia, Sanjoy Chowdhury, Alexander Toshev",
-      "summary": "Learning from brief, self-generated insights after failed attempts, then internalizing those insights during training.",
+      "summary": "After each failed attempt, the agent writes a short lesson from the verifier\u2019s feedback. Training helps it apply those lessons even when they are absent from the prompt.",
       "primary": "https://arxiv.org/abs/2609.37633",
       "links": [
         {
@@ -51,14 +51,14 @@ window.SC_RESEARCH = {
     {
       "id": "simulate",
       "short": "Simulate to Generalize",
-      "year": 2026,
-      "venue": "arXiv",
+      "year": 2027,
+      "venue": "EACL",
       "topic": "agents",
       "image": "images/simulate-overview.png",
       "recognition": "",
       "title": "Simulate to Generalize: Scaling Stateful Supervision for API-calling Agents using LLM World Models",
       "authors": "Seanie Lee, Sanjoy Chowdhury, Chao Jiang, Cheng-Yu Hsieh, Ting-Yao Hu, Alexander T Toshev, Oncel Tuzel, Raviteja Vemulapalli",
-      "summary": "Generating stateful API-calling trajectories with LLM world models to train agents that generalize to unseen environments.",
+      "summary": "Given API specifications, a language model simulates how each call changes the environment. The resulting trajectories train agents to use unfamiliar APIs.",
       "primary": "https://arxiv.org/abs/2607.16900",
       "links": [
         {
@@ -68,6 +68,85 @@ window.SC_RESEARCH = {
         {
           "label": "Apple MLR",
           "url": "https://machinelearning.apple.com/research/environment-free"
+        }
+      ],
+      "topic_label": "Agents & Efficient Reasoning",
+      "presentations": [],
+      "previous_title": "Environment-free Synthetic Data Generation for API-Calling Agents"
+    },
+    {
+      "id": "affectedit",
+      "short": "AffectEdit",
+      "year": 2026,
+      "venue": "arXiv",
+      "topic": "generation",
+      "image": "images/affectedit-overview.png",
+      "alt": "AffectEdit compares how metrics score an unchanged image, a successful edit and a replacement scene.",
+      "recognition": "",
+      "title": "AffectEdit: What Should an Affective Image Editing Metric Measure?",
+      "authors": "Kilichbek Haydarov, Digbalay Bose, Sanjoy Chowdhury, Sayan Nag, Mohamed Elhoseiny",
+      "summary": "We collected human ratings for 1,406 image edits to test whether metrics reward a change in emotion while preserving the original scene.",
+      "primary": "https://arxiv.org/abs/2612.28798",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.28798"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.28798"
+        }
+      ],
+      "topic_label": "Cross-modal Generation",
+      "presentations": []
+    },
+    {
+      "id": "cbmllm",
+      "short": "Concept Bottleneck MLLM",
+      "year": 2026,
+      "venue": "arXiv",
+      "topic": "vision-language",
+      "image": "images/cbmllm-overview.png",
+      "alt": "A puppy, frisbee and basket illustrate how concept tokens link regions to words in the caption.",
+      "recognition": "",
+      "title": "Concept Bottleneck Multimodal LLM",
+      "authors": "Balaji Darur, Kabir Jamadar, Sanjoy Chowdhury, Ponnurangam Kumaraguru",
+      "summary": "CBMLLM uses the same concept token to locate each object and describe it, so readers can inspect which region supports each phrase in a caption.",
+      "primary": "https://arxiv.org/abs/2612.06589",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.06589"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.06589"
+        }
+      ],
+      "topic_label": "Integrating Vision-Language",
+      "presentations": []
+    },
+    {
+      "id": "judgemix",
+      "short": "JudgeMix",
+      "year": 2026,
+      "venue": "arXiv",
+      "topic": "agents",
+      "image": "images/judgemix-overview.png",
+      "alt": "JudgeMix uses step-by-step evaluations to choose between agent and expert actions and weight the training examples.",
+      "recognition": "",
+      "title": "JudgeMix: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents",
+      "authors": "Cheng-Yu Hsieh, Ting-Yao Hu, Sanjoy Chowdhury, Fatih Ilhan, Oncel Tuzel, Raviteja Vemulapalli",
+      "summary": "A judge checks each action an agent proposes, calls on an expert when the agent struggles, and adjusts how much each step contributes to training.",
+      "primary": "https://arxiv.org/abs/2611.16174",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.16174"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.16174"
         }
       ],
       "topic_label": "Agents & Efficient Reasoning",
@@ -701,11 +780,12 @@ window.SC_RESEARCH = {
       ],
       "period": "2025\u2013present",
       "color": "#507f65",
-      "description": "At Apple, my current focus is efficient on-device tool-calling agents and reasoning compression. My public work studies how agents learn from feedback, reason over evidence, and act in unfamiliar environments. MAGNET (NeurIPS 2025) coordinates agents across multiple videos. In 2026, Simulate to Generalize scales stateful API-calling supervision with LLM world models; RLTL;DR internalizes self-generated insights; and MoE Expert Selection aligns expert routing with agent operations. Minimal Cores examines which reasoning steps support a prediction, while our TMLR survey maps perception, reasoning, planning, memory, and action in multimodal agents.",
+      "description": "At Apple, I work on efficient on-device agents and reasoning compression. How can an agent learn from a mistake? RLTL;DR teaches agents to use lessons they write after failed attempts. JudgeMix asks an expert to step in when the agent needs help. Simulate to Generalize creates practice tasks from API specifications, and our MoE work studies which experts an agent uses at each step. I also study how agents reason across videos in MAGNET, which steps matter in long reasoning traces, and how multimodal agents combine perception and action.",
       "ids": [
         "moe-routing",
         "rltldr",
         "simulate",
+        "judgemix",
         "minimal-cores",
         "agent-survey",
         "magnet"
@@ -720,8 +800,9 @@ window.SC_RESEARCH = {
       ],
       "period": "2023\u2013present",
       "color": "#b89846",
-      "description": "How can visual and language cues guide the generation or refinement of audio? MeLFusion (CVPR 2024, Highlight · Top 2.8%) combines images and text to synthesize music with diffusion models. AdVerb (ICCV 2023) uses visual context to estimate clean audio from reverberant recordings. Together, they study cross-modal conditioning for creative synthesis and audio restoration. More recent work, including MAGNET and AMUSE, broadens my focus to evidence-grounded multimodal reasoning and agents; those papers appear in the related directions below.",
+      "description": "How can we guide what a model changes and measure what it preserves? AffectEdit tests whether an image edit conveys a target emotion while keeping the original scene. MeLFusion (CVPR 2024, Highlight \u00b7 Top 2.8%) combines images and text to synthesize music. AdVerb (ICCV 2023) uses visual context to recover clean audio from reverberant recordings.",
       "ids": [
+        "affectedit",
         "melfusion",
         "adverb"
       ]
@@ -769,8 +850,9 @@ window.SC_RESEARCH = {
       ],
       "period": "2022\u2013present",
       "color": "#588f9b",
-      "description": "My vision-language work connects robust representation learning to understanding and embodied interaction. APoLLo (EMNLP 2023) combines adapters and prompts for few-shot adaptation. ASPIRE (ACL Findings 2024) uses language-guided augmentation to reduce reliance on spurious visual cues. Wayfinding / VLMNav (NAACL 2024) synthesizes platform-independent navigation instructions through in-context learning. Intent-o-meter (Scientific Reports 2024) combines image, text, and psychological cues to model perceived intent in social media posts. These foundations connect to the newer agentic work on learning, reasoning, and acting across environments.",
+      "description": "Which parts of an image support the words a model generates? Concept Bottleneck Multimodal LLM connects the description of each object to its location through a shared concept token. My earlier work studies how models adapt to few examples in APoLLo, avoid spurious cues in ASPIRE, generate navigation instructions in Wayfinding, and infer perceived intent in social media posts in Intent-o-meter.",
       "ids": [
+        "cbmllm",
         "intent",
         "aspire",
         "wayfinding",
@@ -809,10 +891,11 @@ window.SC_RESEARCH = {
     const search = document.getElementById('pub-search');
     const status = document.getElementById('pub-status');
     let selectedYear = 'all';
-    const searchable = new Map(papers.map(paper => [paper, paper.textContent.toLowerCase()]));
+    const normalize = text => text.toLowerCase().replace(/rltl;dr/g, 'rltldr');
+    const searchable = new Map(papers.map(paper => [paper, normalize(paper.textContent)]));
 
     function filterPapers() {
-      const query = search.value.trim().toLowerCase();
+      const query = normalize(search.value.trim());
       let visible = 0;
       papers.forEach(paper => {
         const matchesYear = selectedYear === 'all' ||
@@ -862,13 +945,14 @@ window.SC_RESEARCH = {
   function openPaper(paper) {
     if (!dialog || typeof dialog.showModal !== 'function') return false;
     detail('title').textContent = paper.title;
-    detail('summary').textContent = paper.summary;
+    detail('summary').textContent = paper.summary +
+      (paper.previous_title ? ' Previously titled “' + paper.previous_title + '”.' : '');
     const figure = detail('image');
     if (figure) {
       const listedFigure = document.getElementById('paper-' + paper.id)?.querySelector('img') ||
         main.querySelector('[data-paper-id="' + paper.id + '"] img');
       figure.src = listedFigure ? listedFigure.src : '/' + paper.image;
-      figure.alt = 'Overview figure from ' + paper.short;
+      figure.alt = paper.alt || 'Overview figure from ' + paper.short;
       figure.hidden = !paper.image;
     }
     const authorElement = detail('authors');
