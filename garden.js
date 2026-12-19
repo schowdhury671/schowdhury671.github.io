@@ -4,6 +4,87 @@ window.SC_RESEARCH = {
   "updated": "2026-12-18",
   "papers": [
     {
+      "id": "cbmllm",
+      "short": "Concept Bottleneck MLLM",
+      "year": 2026,
+      "venue": "arXiv",
+      "topic": "vision-language",
+      "image": "images/cbmllm-overview.png",
+      "alt": "A puppy, frisbee and basket illustrate how concept tokens link regions to words in the caption.",
+      "recognition": "",
+      "title": "Concept Bottleneck Multimodal LLM",
+      "authors": "Balaji Darur, Kabir Jamadar, Sanjoy Chowdhury, Ponnurangam Kumaraguru",
+      "summary": "CBMLLM uses the same concept token to locate each object and describe it, so readers can inspect which region supports each phrase in a caption.",
+      "primary": "https://arxiv.org/abs/2612.06589",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.06589"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.06589"
+        }
+      ],
+      "topic_label": "Integrating Vision-Language",
+      "presentations": [],
+      "status": "Under review"
+    },
+    {
+      "id": "affectedit",
+      "short": "AffectEdit",
+      "year": 2026,
+      "venue": "arXiv",
+      "topic": "generation",
+      "image": "images/affectedit-overview.png",
+      "alt": "AffectEdit compares how metrics score an unchanged image, a successful edit and a replacement scene.",
+      "recognition": "",
+      "title": "AffectEdit: What Should an Affective Image Editing Metric Measure?",
+      "authors": "Kilichbek Haydarov, Digbalay Bose, Sanjoy Chowdhury, Sayan Nag, Mohamed Elhoseiny",
+      "summary": "We collected human ratings for 1,406 image edits to test whether metrics reward a change in emotion while preserving the original scene.",
+      "primary": "https://arxiv.org/abs/2612.28798",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2612.28798"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2612.28798"
+        }
+      ],
+      "topic_label": "Cross-modal Generation",
+      "presentations": [],
+      "status": "Under review"
+    },
+    {
+      "id": "judgemix",
+      "short": "JudgeMix",
+      "year": 2026,
+      "venue": "arXiv",
+      "topic": "agents",
+      "image": "images/judgemix-overview.png",
+      "alt": "JudgeMix uses step-by-step evaluations to choose between agent and expert actions and weight the training examples.",
+      "recognition": "",
+      "title": "JudgeMix: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents",
+      "authors": "Cheng-Yu Hsieh, Ting-Yao Hu, Sanjoy Chowdhury, Fatih Ilhan, Oncel Tuzel, Raviteja Vemulapalli",
+      "summary": "A judge checks each action an agent proposes, calls on an expert when the agent struggles, and adjusts how much each step contributes to training.",
+      "primary": "https://arxiv.org/abs/2611.16174",
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://arxiv.org/abs/2611.16174"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.16174"
+        }
+      ],
+      "topic_label": "Agents & Efficient Reasoning",
+      "presentations": [],
+      "status": "Under review"
+    },
+    {
       "id": "moe-routing",
       "short": "MoE expert selection",
       "year": 2026,
@@ -77,84 +158,6 @@ window.SC_RESEARCH = {
       "topic_label": "Agents & Efficient Reasoning",
       "presentations": [],
       "previous_title": "Environment-free Synthetic Data Generation for API-Calling Agents"
-    },
-    {
-      "id": "affectedit",
-      "short": "AffectEdit",
-      "year": 2026,
-      "venue": "arXiv",
-      "topic": "generation",
-      "image": "images/affectedit-overview.png",
-      "alt": "AffectEdit compares how metrics score an unchanged image, a successful edit and a replacement scene.",
-      "recognition": "",
-      "title": "AffectEdit: What Should an Affective Image Editing Metric Measure?",
-      "authors": "Kilichbek Haydarov, Digbalay Bose, Sanjoy Chowdhury, Sayan Nag, Mohamed Elhoseiny",
-      "summary": "We collected human ratings for 1,406 image edits to test whether metrics reward a change in emotion while preserving the original scene.",
-      "primary": "https://arxiv.org/abs/2612.28798",
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.28798"
-        },
-        {
-          "label": "PDF",
-          "url": "https://arxiv.org/pdf/2612.28798"
-        }
-      ],
-      "topic_label": "Cross-modal Generation",
-      "presentations": []
-    },
-    {
-      "id": "cbmllm",
-      "short": "Concept Bottleneck MLLM",
-      "year": 2026,
-      "venue": "arXiv",
-      "topic": "vision-language",
-      "image": "images/cbmllm-overview.png",
-      "alt": "A puppy, frisbee and basket illustrate how concept tokens link regions to words in the caption.",
-      "recognition": "",
-      "title": "Concept Bottleneck Multimodal LLM",
-      "authors": "Balaji Darur, Kabir Jamadar, Sanjoy Chowdhury, Ponnurangam Kumaraguru",
-      "summary": "CBMLLM uses the same concept token to locate each object and describe it, so readers can inspect which region supports each phrase in a caption.",
-      "primary": "https://arxiv.org/abs/2612.06589",
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2612.06589"
-        },
-        {
-          "label": "PDF",
-          "url": "https://arxiv.org/pdf/2612.06589"
-        }
-      ],
-      "topic_label": "Integrating Vision-Language",
-      "presentations": []
-    },
-    {
-      "id": "judgemix",
-      "short": "JudgeMix",
-      "year": 2026,
-      "venue": "arXiv",
-      "topic": "agents",
-      "image": "images/judgemix-overview.png",
-      "alt": "JudgeMix uses step-by-step evaluations to choose between agent and expert actions and weight the training examples.",
-      "recognition": "",
-      "title": "JudgeMix: Judge-Guided Mixed-Rollout Data Synthesis for LLM Agents",
-      "authors": "Cheng-Yu Hsieh, Ting-Yao Hu, Sanjoy Chowdhury, Fatih Ilhan, Oncel Tuzel, Raviteja Vemulapalli",
-      "summary": "A judge checks each action an agent proposes, calls on an expert when the agent struggles, and adjusts how much each step contributes to training.",
-      "primary": "https://arxiv.org/abs/2611.16174",
-      "links": [
-        {
-          "label": "Paper",
-          "url": "https://arxiv.org/abs/2611.16174"
-        },
-        {
-          "label": "PDF",
-          "url": "https://arxiv.org/pdf/2611.16174"
-        }
-      ],
-      "topic_label": "Agents & Efficient Reasoning",
-      "presentations": []
     },
     {
       "title": "AMUSE: Audio-Visual Benchmark and Alignment Framework for Agentic Multi-Speaker Understanding",
@@ -786,10 +789,10 @@ window.SC_RESEARCH = {
       "color": "#507f65",
       "description": "At Apple, I work on efficient on-device agents and reasoning compression. How can an agent learn from a mistake? RLTL;DR teaches agents to use lessons they write after failed attempts. JudgeMix asks an expert to step in when the agent needs help. Simulate to Generalize creates practice tasks from API specifications, and our MoE work studies which experts an agent uses at each step. I also study how agents reason across videos in MAGNET, which steps matter in long reasoning traces, and how multimodal agents combine perception and action.",
       "ids": [
+        "judgemix",
         "moe-routing",
         "rltldr",
         "simulate",
-        "judgemix",
         "minimal-cores",
         "agent-survey",
         "magnet"
@@ -974,7 +977,8 @@ window.SC_RESEARCH = {
     venue.className = 'sc-venue';
     venue.textContent = `${paper.venue} ${paper.venue_year ?? paper.year}`;
     const topic = document.createElement('span');
-    topic.textContent = paper.venue === 'arXiv' ? '· Preprint · ' + paper.topic_label : '· ' + paper.topic_label;
+    const labels = [paper.venue === 'arXiv' && 'Preprint', paper.status, paper.topic_label];
+    topic.textContent = '· ' + labels.filter(Boolean).join(' · ');
     meta.append(venue, topic);
     if (paper.recognition) {
       const recognition = document.createElement('span');
