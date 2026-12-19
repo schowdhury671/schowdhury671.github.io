@@ -1,11 +1,13 @@
 /* Updated 18 December 2026. Bibliographic data checked against original papers. */
+// Group new papers by submission year. Set venue_year when the conference is in a different year.
 window.SC_RESEARCH = {
   "updated": "2026-12-18",
   "papers": [
     {
       "id": "moe-routing",
       "short": "MoE expert selection",
-      "year": 2027,
+      "year": 2026,
+      "venue_year": 2027,
       "venue": "ICLR",
       "topic": "agents",
       "image": "images/moe-routing-overview.png",
@@ -26,7 +28,8 @@ window.SC_RESEARCH = {
     {
       "id": "rltldr",
       "short": "RLTL;DR",
-      "year": 2027,
+      "year": 2026,
+      "venue_year": 2027,
       "venue": "ICLR",
       "topic": "agents",
       "image": "images/rltldr-overview.png",
@@ -51,7 +54,8 @@ window.SC_RESEARCH = {
     {
       "id": "simulate",
       "short": "Simulate to Generalize",
-      "year": 2027,
+      "year": 2026,
+      "venue_year": 2027,
       "venue": "EACL",
       "topic": "agents",
       "image": "images/simulate-overview.png",
@@ -968,7 +972,7 @@ window.SC_RESEARCH = {
     meta.replaceChildren();
     const venue = document.createElement('span');
     venue.className = 'sc-venue';
-    venue.textContent = `${paper.venue} ${paper.year}`;
+    venue.textContent = `${paper.venue} ${paper.venue_year ?? paper.year}`;
     const topic = document.createElement('span');
     topic.textContent = paper.venue === 'arXiv' ? '· Preprint · ' + paper.topic_label : '· ' + paper.topic_label;
     meta.append(venue, topic);
